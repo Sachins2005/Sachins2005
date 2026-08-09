@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Sachin Singh
-**A passionate Full Stack Developer and AI&ML Enthusiast 
+**A passionate Full Stack Developer and AI&ML Enthusiast **
 
 Email Me 👉 ✉️ sachinsinghstp2005@gmail.com
 
