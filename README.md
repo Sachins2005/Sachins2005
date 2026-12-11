@@ -37,4 +37,6 @@ Email Me 👉 ✉️ sachinsinghstp2005@gmail.com
 ---
 [![](https://visitcount.itsvg.in/api?id=Sachins2005&label=Profile%20Views&color=2&icon=5&pretty=false)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<a href="https://visitcount.itsvg.in">
+  <img src="https://visitcount.itsvg.in/api?id=Sachins2005&label=Profile%20Views&color=2&icon=5&pretty=false" />
+</a>
